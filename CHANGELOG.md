@@ -8,6 +8,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [1.1.0] - 2026-12-13
 
+### Added
+
+- `plugin/.claude-plugin/icon.png`: listing icon for the Claude plugin
+  directory, a copy of `assets/logo.png`.
+
 ### Changed
 
 - The plugin now lives in `plugin/` (`plugin/.claude-plugin/plugin.json`,
@@ -18,6 +23,9 @@ All notable changes to this project are documented here. The format follows
   instead of running a script.
 - `quick_validate.py` moved from the skill's `scripts/` folder to `tools/`.
   It is no longer installed with the skill.
+- `agents/analyzer.md`: the example execution patterns are written as plain
+  sentences, which the directory's safety scan no longer reads as a shell
+  pipeline.
 - `.gitattributes`: every text rule sets `eol=lf`.
 - New logo: a spark inside a hexagon that sends out growing hexagons, a
   skill that makes skills.

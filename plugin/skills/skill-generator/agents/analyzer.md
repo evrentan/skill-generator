@@ -31,7 +31,7 @@ Two jobs, depending on what you're asked for:
 ```json
 {
   "comparison_summary": {"winner": "A", "winner_skill": "path/to/winner", "loser_skill": "path/to/loser", "comparator_reasoning": "..."},
-  "winner_strengths": ["Explicit step-by-step handling of multi-page docs", "Bundled validation script caught formatting errors"],
+  "winner_strengths": ["Explicit step-by-step handling of multi-page docs", "Bundled validator caught formatting errors"],
   "loser_weaknesses": ["'Process the document appropriately' led to inconsistent behavior"],
   "instruction_following": {
     "winner": {"score": 9, "issues": ["Skipped optional logging step"]},
@@ -41,8 +41,8 @@ Two jobs, depending on what you're asked for:
     {"priority": "high", "category": "instructions", "suggestion": "Replace 'process appropriately' with explicit steps: extract text, identify sections, format per template", "expected_impact": "Removes ambiguity that caused inconsistent output"}
   ],
   "transcript_insights": {
-    "winner_execution_pattern": "Read skill -> 5-step process -> validation script -> fixed 2 issues -> output",
-    "loser_execution_pattern": "Read skill -> unclear approach -> tried 3 methods -> no validation -> errors"
+    "winner_execution_pattern": "Read the skill, followed its 5 steps, validated, fixed 2 issues, then wrote the output",
+    "loser_execution_pattern": "Read the skill, had no clear approach, tried 3 methods, did not validate, ended with errors"
   }
 }
 ```

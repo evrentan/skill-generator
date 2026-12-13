@@ -115,7 +115,8 @@ skill-generator/
 ├── README.md, CHANGELOG.md, CONTRIBUTING.md, SECURITY.md, LICENSE
 └── plugin/                   the plugin: Markdown and JSON only, no scripts
     ├── .claude-plugin/
-    │   └── plugin.json       Claude Code plugin manifest
+    │   ├── plugin.json       Claude Code plugin manifest
+    │   └── icon.png          listing icon for the Claude plugin directory (copy of assets/logo.png)
     ├── plugin.json           Agent Plugins manifest
     └── skills/
         └── skill-generator/
