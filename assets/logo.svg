@@ -1,22 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="skill-generator logo">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1E293B"/>
-      <stop offset="1" stop-color="#0F172A"/>
+      <stop offset="0" stop-color="#241B4F"/>
+      <stop offset="1" stop-color="#0B1020"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#C4B5FD"/>
-      <stop offset="1" stop-color="#8B5CF6"/>
+    <radialGradient id="glow" cx="241" cy="282" r="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shell" x1="126" y1="106" x2="386" y2="406" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DDD6FE"/>
+      <stop offset="0.55" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="179" y1="220" x2="303" y2="344" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="born" x1="334" y1="40" x2="390" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#99F6E4"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
     </linearGradient>
   </defs>
   <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <path d="M120 96 H280 L352 168 V400 A24 24 0 0 1 328 424 H120 A24 24 0 0 1 96 400 V120 A24 24 0 0 1 120 96 Z" fill="#0B1220" stroke="url(#accent)" stroke-width="20" stroke-linejoin="round"/>
-  <path d="M280 96 V144 A24 24 0 0 0 304 168 H352" fill="none" stroke="url(#accent)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-  <g stroke="#334155" stroke-width="18" stroke-linecap="round">
-    <line x1="148" y1="232" x2="300" y2="232"/>
-    <line x1="148" y1="288" x2="268" y2="288"/>
-  </g>
-  <polyline points="152,352 188,384 252,320" fill="none" stroke="#5EEAD4" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M392 216 C398 268 412 282 464 288 C412 294 398 308 392 360 C386 308 372 294 320 288 C372 282 386 268 392 216 Z" fill="url(#accent)"/>
-  <path d="M424 104 C427 128 434 135 458 138 C434 141 427 148 424 172 C421 148 414 141 390 138 C414 135 421 128 424 104 Z" fill="#C4B5FD"/>
+  <circle cx="241" cy="282" r="170" fill="url(#glow)"/>
+  <path d="M288 124.5 L256 106 L126.1 181 L126.1 331 L256 406 L385.9 331 L385.9 181 L354 162.5" fill="none" stroke="url(#shell)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M241 220 C246 264 259 277 303 282 C259 287 246 300 241 344 C236 300 223 287 179 282 C223 277 236 264 241 220 Z" fill="url(#spark)"/>
+  <polygon points="287,189.3 298.3,195.8 298.3,208.8 287,215.3 275.7,208.8 275.7,195.8" fill="#C4B5FD" stroke="#C4B5FD" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="320,124.1 338.2,134.6 338.2,155.6 320,166.1 301.8,155.6 301.8,134.6" fill="#93C5FD" stroke="#93C5FD" stroke-width="8" stroke-linejoin="round"/>
+  <polygon points="362,40.4 389.7,56.4 389.7,88.4 362,104.4 334.3,88.4 334.3,56.4" fill="url(#born)" stroke="url(#born)" stroke-width="10" stroke-linejoin="round"/>
 </svg>

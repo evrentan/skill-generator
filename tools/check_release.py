@@ -11,8 +11,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL = ROOT / "skills" / "skill-generator"
-VERSIONED = ["plugin.json", ".claude-plugin/plugin.json", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"]
+SKILL = ROOT / "plugin" / "skills" / "skill-generator"
+VERSIONED = ["plugin/plugin.json", "plugin/.claude-plugin/plugin.json", ".codex-plugin/plugin.json", ".cursor-plugin/plugin.json"]
 UNVERSIONED = [".claude-plugin/marketplace.json", ".agents/plugins/marketplace.json"]
 
 
@@ -33,7 +33,7 @@ def main():
         load(rel)
     errors = [f"{name}: version {got!r}, SKILL.md has {version!r}" for name, got in found.items() if got != version]
     if not filecmp.cmp(ROOT / "LICENSE", SKILL / "LICENSE", shallow=False):
-        errors.append("skills/skill-generator/LICENSE differs from LICENSE")
+        errors.append("plugin/skills/skill-generator/LICENSE differs from LICENSE")
     if errors:
         sys.exit("\n".join(errors))
     print(f"OK: version {version}, LICENSE in sync")

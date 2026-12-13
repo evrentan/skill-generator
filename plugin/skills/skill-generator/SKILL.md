@@ -3,7 +3,7 @@ name: skill-generator
 description: Generate new agent skills from scratch and update, refactor, or improve existing skills the user points to. Covers interviewing the user, drafting SKILL.md with bundled scripts/references/assets, auditing an existing skill against best practices, applying targeted edits, running test prompts with and without the skill, grading results, and tuning the description so the skill triggers reliably. Use this whenever the user wants to create, write, scaffold, generate, update, edit, fix, improve, refactor, extend, merge, split, review, or benchmark a skill or SKILL.md, wants to turn a workflow or conversation into a reusable skill, or says a skill is not triggering or not behaving as expected, even if they do not say the word "generator".
 license: Apache-2.0. Adapted from Anthropic's skill-creator; see LICENSE
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Skill Generator
@@ -29,7 +29,7 @@ Both modes share the same loop:
 
 1. Understand intent
 2. Draft or edit
-3. Validate structure (`scripts/quick_validate.py`)
+3. Validate structure (`references/validation-checklist.md`)
 4. Run realistic test prompts (optional but recommended)
 5. Review results with the user
 6. Improve and repeat until the user is happy
@@ -106,9 +106,7 @@ skill-name/
 
 ### 4. Validate
 
-```bash
-python3 <this-skill-dir>/scripts/quick_validate.py <path-to-new-skill>
-```
+Read `references/validation-checklist.md` and check the new skill against every item.
 
 Fix errors; consider warnings. Then go to **Testing**, or straight to **Description tuning** if the user skipped tests.
 
@@ -175,8 +173,9 @@ Check the skill against `references/skill-format.md` and this list:
 
 ### 6. Validate and show the diff
 
+Check the edited skill against every item in `references/validation-checklist.md`, then show the diff:
+
 ```bash
-python3 <this-skill-dir>/scripts/quick_validate.py <skill-path>
 diff -ru --exclude secrets --exclude '.env*' --exclude '*.key' --exclude '*.pem' \
   <workspace>/skill-snapshot <skill-path>
 ```
@@ -330,13 +329,13 @@ Look at misses on the training split: false negatives usually mean missing trigg
 
 ### 4. Apply
 
-Update the frontmatter, show the user before/after and the scores, and re-run `quick_validate.py`.
+Update the frontmatter, show the user before/after and the scores, and go through `references/validation-checklist.md` again.
 
 ---
 
 ## Finishing up
 
-- Run `scripts/quick_validate.py` one last time.
+- Go through `references/validation-checklist.md` one last time.
 - Delete or keep the `<skill-name>-workspace/` — ask the user; don't silently delete it.
 - Summarize: skill path, what it does, how to invoke it, test results, and any known limitations.
 - If the user wants a shareable package, leave credentials and workspaces out: `cd <parent-dir> && zip -r <skill-name>.zip <skill-name> -x '*-workspace/*' '*/secrets/*' '*.env*' '*.key' '*.pem'`. Then list the zip contents (`unzip -l`) to confirm nothing sensitive went in.
@@ -348,6 +347,6 @@ Update the frontmatter, show the user before/after and the scores, and re-run `q
 - `agents/grader.md` — how to grade assertions against outputs.
 - `agents/comparator.md` — blind A/B comparison.
 - `agents/analyzer.md` — why one version won, and benchmark pattern analysis.
-- `scripts/quick_validate.py` — structural validation of a skill folder.
+- `references/validation-checklist.md` — structural checks for a skill folder. Read at every validate step.
 
 The core loop one more time: understand → draft/edit → validate → test with and without → review with the user → improve → repeat → tune the description.

@@ -6,6 +6,24 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-13
+
+### Changed
+
+- The plugin now lives in `plugin/` (`plugin/.claude-plugin/plugin.json`,
+  `plugin/plugin.json` and `plugin/skills/skill-generator/`), so that folder
+  holds only Markdown and JSON, as the Claude plugin directory requires. The
+  marketplace and the Codex and Cursor manifests point at it.
+- The skill validates structure with `references/validation-checklist.md`
+  instead of running a script.
+- `quick_validate.py` moved from the skill's `scripts/` folder to `tools/`.
+  It is no longer installed with the skill.
+- `.gitattributes`: every text rule sets `eol=lf`.
+- New logo: a spark inside a hexagon that sends out growing hexagons, a
+  skill that makes skills.
+- README: Claude Code install commands use the shell form; Devin installs
+  use the manual install.
+
 ## [1.0.0] - 2026-10-31
 
 ### Added
@@ -31,5 +49,6 @@ All notable changes to this project are documented here. The format follows
   copy stays in sync and verifies the manifest versions match on Linux,
   macOS and Windows.
 
-[Unreleased]: https://github.com/evrentan/skill-generator/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/evrentan/skill-generator/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/evrentan/skill-generator/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/evrentan/skill-generator/releases/tag/v1.0.0

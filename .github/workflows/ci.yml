@@ -24,8 +24,8 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: compile scripts
-        run: python -m py_compile skills/skill-generator/scripts/quick_validate.py tools/check_release.py
+        run: python -m py_compile tools/quick_validate.py tools/check_release.py
       - name: validate skill
-        run: python skills/skill-generator/scripts/quick_validate.py skills/skill-generator
+        run: python tools/quick_validate.py plugin/skills/skill-generator
       - name: manifest versions and license copy in sync
         run: python tools/check_release.py

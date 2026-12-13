@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "skill-generator",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Create, update and benchmark agent skills: interview the user, draft SKILL.md with bundled files, validate the structure, test with and without the skill, grade the results and tune the description so it triggers reliably.",
   "author": {
     "name": "Evren Tan",
