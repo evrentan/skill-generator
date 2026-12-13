@@ -23,9 +23,9 @@ All notable changes to this project are documented here. The format follows
   instead of running a script.
 - `quick_validate.py` moved from the skill's `scripts/` folder to `tools/`.
   It is no longer installed with the skill.
-- `agents/analyzer.md`: the example execution patterns are written as plain
-  sentences, which the directory's safety scan no longer reads as a shell
-  pipeline.
+- `agents/analyzer.md`: reworded a line where the word "eval" stood directly
+  before a path in backticks, which the directory's safety scan read as a
+  shell command. The example execution patterns are plain sentences now.
 - `.gitattributes`: every text rule sets `eol=lf`.
 - New logo: a spark inside a hexagon that sends out growing hexagons, a
   skill that makes skills.

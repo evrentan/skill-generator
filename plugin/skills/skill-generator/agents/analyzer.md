@@ -65,7 +65,7 @@ Purpose: surface patterns and anomalies. Do **not** suggest skill improvements h
 
 ### Inputs
 
-- **iteration_dir**: contains per-eval `with_skill/` and `baseline/` runs with `grading.json` (and maybe `timing.json`)
+- **iteration_dir**: holds one folder per test case, each with a `with_skill/` run and a `baseline/` run, and each run with a `grading.json` (and maybe a `timing.json`)
 - **skill_path**
 - **output_path**: where to write notes (JSON array of strings), or append to `benchmark.md`
 
