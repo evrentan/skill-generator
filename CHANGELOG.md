@@ -12,6 +12,9 @@ All notable changes to this project are documented here. The format follows
 
 - `plugin/.claude-plugin/icon.png`: listing icon for the Claude plugin
   directory, a copy of `assets/logo.png`.
+- `PRIVACY.md`: the plugin collects no data.
+- Claude plugin manifest: `documentationUrl`, `supportUrl` and
+  `privacyPolicyUrl` for the directory listing.
 
 ### Changed
 

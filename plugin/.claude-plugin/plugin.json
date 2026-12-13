@@ -8,6 +8,9 @@
   },
   "homepage": "https://github.com/evrentan/skill-generator",
   "repository": "https://github.com/evrentan/skill-generator",
+  "documentationUrl": "https://github.com/evrentan/skill-generator#readme",
+  "supportUrl": "https://github.com/evrentan/skill-generator/issues",
+  "privacyPolicyUrl": "https://github.com/evrentan/skill-generator/blob/main/PRIVACY.md",
   "license": "Apache-2.0",
   "keywords": [
     "skills",

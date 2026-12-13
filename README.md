@@ -112,7 +112,7 @@ skill-generator/
 ├── assets/
 │   ├── logo.svg              README logo and Codex composer icon
 │   └── logo.png              Codex and Cursor plugin card logo
-├── README.md, CHANGELOG.md, CONTRIBUTING.md, SECURITY.md, LICENSE
+├── README.md, CHANGELOG.md, CONTRIBUTING.md, SECURITY.md, PRIVACY.md, LICENSE
 └── plugin/                   the plugin: Markdown and JSON only, no scripts
     ├── .claude-plugin/
     │   ├── plugin.json       Claude Code plugin manifest
@@ -135,8 +135,9 @@ skill-generator/
 ## Contributing
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the guide,
-[`CHANGELOG.md`](CHANGELOG.md) for release notes and
-[`SECURITY.md`](SECURITY.md) for reporting vulnerabilities.
+[`CHANGELOG.md`](CHANGELOG.md) for release notes,
+[`SECURITY.md`](SECURITY.md) for reporting vulnerabilities and
+[`PRIVACY.md`](PRIVACY.md) for the privacy policy.
 
 ## License
 
